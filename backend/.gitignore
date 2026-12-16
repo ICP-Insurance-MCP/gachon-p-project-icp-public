@@ -1,0 +1,6 @@
+# data 에는 조회용 DB(모의DB 가공본)와 서비스 DB가 생긴다. 저장소에 올리지 않는다
+/data/
+/reports/
+__pycache__/
+.venv/
+.pytest_cache/

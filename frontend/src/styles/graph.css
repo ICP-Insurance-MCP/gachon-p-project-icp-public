@@ -1,0 +1,13 @@
+/* 연결 관계 그래프 */
+.canvas { position: relative; border: 1px solid var(--line); border-radius: 10px; background: #fcfcfd; overflow: hidden; height: 540px; }
+.canvas svg { width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; user-select: none; }
+.canvas svg.drag { cursor: grabbing; }
+.canvas svg g { outline: none; }
+.canvas svg g:focus-visible > circle:nth-last-of-type(2) { stroke: var(--blue); stroke-width: 4; }
+.canvas .zoom { position: absolute; right: 10px; top: 10px; display: flex; gap: 4px; }
+.tip { position: absolute; pointer-events: none; z-index: 5; background: var(--ink); color: #fff; border-radius: 8px; padding: 8px 10px; font-size: 12px; line-height: 18px; white-space: nowrap; transform: translate(-50%, calc(-100% - 14px)); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12px; color: var(--muted); align-items: center; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -2px; border: 2px solid var(--faint); background: #fff; }
+.legend i.위험 { border-color: var(--red); background: var(--red100); }
+.legend i.주의 { border-color: var(--amber); background: var(--amber100); }
+.legend i.ln { width: 18px; height: 0; border: 0; border-top: 2px solid var(--red); border-radius: 0; vertical-align: 4px; }

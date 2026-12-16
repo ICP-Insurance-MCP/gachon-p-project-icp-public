@@ -1,0 +1,40 @@
+/* 검색 후 화면 */
+.sticky { position: sticky; top: 0; z-index: 20; background: #fff; border-bottom: 1px solid var(--line); }
+.sticky .in { max-width: 1376px; margin: 0 auto; padding: 12px 32px; display: flex; flex-direction: column; gap: 10px; }
+.trail { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 12px; color: var(--muted); }
+.trail button { border: 0; background: none; padding: 4px 8px; border-radius: 6px; color: var(--blue-ink); font-weight: 600; }
+.trail button:hover { background: var(--blue100); }
+.trail .now { padding: 4px 8px; font-weight: 700; color: var(--ink); }
+.anchors { display: flex; gap: 4px; }
+.anchors a { text-decoration: none; color: var(--ink2); font-weight: 600; padding: 6px 10px; border-radius: 8px; }
+.anchors a:hover { background: var(--g100); }
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.metric { text-align: left; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; background: #fff; display: flex; flex-direction: column; gap: 6px; }
+.metric:hover { border-color: var(--faint); }
+.metric.on { border-color: var(--blue); box-shadow: 0 0 0 1px var(--blue); }
+.metric.위험 { background: #fdf6f6; }
+.metric.주의 { background: #fffcf2; }
+.metric .v { font-size: 24px; line-height: 32px; font-weight: 700; }
+.metric .v small { font-size: 14px; font-weight: 600; color: var(--muted); margin-left: 2px; }
+.metric.zero .v { color: var(--faint); }
+.evi { border: 1px solid var(--blue); background: var(--blue50); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+.evi .tbl th { background: transparent; }
+.evi .tbl td { border-top-color: #d9e6fb; }
+
+/* 연결 관계: 그래프 옆 목록 */
+.net { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; }
+.side { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.side .box { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
+.side .box.picked { border-color: var(--blue); background: var(--blue50); }
+.acc { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 6px 0; border-top: 1px solid var(--line); }
+.acc:first-of-type { border-top: 0; }
+
+@media (max-width: 1000px) {
+  .grid3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .net { grid-template-columns: minmax(0, 1fr); }
+  .sticky .in { padding-left: 16px; padding-right: 16px; }
+}
+
+@media (max-width: 640px) {
+  .grid3 { grid-template-columns: minmax(0, 1fr); }
+}

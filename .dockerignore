@@ -1,0 +1,12 @@
+# 이미지에 넣지 않는 것. backend/data 에서는 조회용 DB만 넣는다.
+.git
+**/.DS_Store
+**/node_modules
+**/dist
+**/.venv
+**/__pycache__
+**/.pytest_cache
+backend/data/*
+!backend/data/app.db
+backend/reports
+backend/tests

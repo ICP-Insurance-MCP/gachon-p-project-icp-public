@@ -1,0 +1,7 @@
+/* 색은 플래드랩스 디자인 시스템 값. 위험 #d21b1b · 주의 #f6bd00 · 정상 gray */
+:root {
+  --ink: #1e1f22; --ink2: #3e3f46; --muted: #53545c; --faint: #989aa4; --line: #dee0e7; --g100: #f1f2f6; --bg: #f7f7fa;
+  --blue: #0c5dde; --blue-ink: #0a4fbd; --blue100: #e7effc; --blue50: #f3f7fd;
+  --red: #d21b1b; --red-ink: #b01212; --red100: #fae8e8;
+  --amber: #f6bd00; --amber-ink: #7a5d00; --amber100: #fef8e5;
+}

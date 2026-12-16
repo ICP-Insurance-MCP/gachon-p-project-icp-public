@@ -1,0 +1,14 @@
+/* 기준표 */
+.cnt4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.cnt4 > div { border-radius: 10px; padding: 12px; background: var(--bg); }
+.cnt4 .k { font-size: 12px; color: var(--muted); }
+.cnt4 .n { font-size: 20px; line-height: 28px; font-weight: 700; }
+.cnt4 .위험 { background: var(--red100); } .cnt4 .위험 .k { color: var(--red-ink); font-weight: 700; }
+.cnt4 .주의 { background: var(--amber100); } .cnt4 .주의 .k { color: var(--amber-ink); font-weight: 700; }
+.cnt4 .정상 { background: var(--g100); } .cnt4 .정상 .k { color: var(--ink2); font-weight: 700; }
+.preview { border: 1px solid var(--blue); background: var(--blue50); border-radius: 10px; padding: 14px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.preview.bad { border-color: var(--red); background: #fdf6f6; }
+
+@media (max-width: 640px) {
+  .cnt4 { grid-template-columns: minmax(0, 1fr); }
+}

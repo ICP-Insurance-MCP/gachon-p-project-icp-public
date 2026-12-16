@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); font-family: 'Pretendard Variable', Pretendard, 'Noto Sans KR', 'Apple SD Gothic Neo', system-ui, sans-serif; font-size: 14px; line-height: 20px; }
+a { color: var(--blue); }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+h1 { margin: 0; font-size: 24px; line-height: 32px; }
+h2 { margin: 0; font-size: 16px; line-height: 24px; }
+.muted { color: var(--muted); }
+.small { font-size: 12px; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.push { margin-left: auto; }
+.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }

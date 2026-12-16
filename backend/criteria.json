@@ -1,0 +1,77 @@
+{
+  "overlap": 2,
+  "items": [
+    {
+      "key": "loop",
+      "name": "반복 관계망(3인 이상 순환)",
+      "what": "순환 관계 구성 인원",
+      "unit": "명",
+      "caution": null,
+      "danger": 3
+    },
+    {
+      "key": "auto_acc",
+      "name": "자동차 사고다발",
+      "what": "최근 36개월 자동차 사고 건수",
+      "unit": "건",
+      "caution": 4,
+      "danger": 5
+    },
+    {
+      "key": "pair",
+      "name": "같은 상대 반복·2인 양방향",
+      "what": "동일 상대 공통 사고 건수",
+      "unit": "건",
+      "caution": 2,
+      "danger": 3
+    },
+    {
+      "key": "early",
+      "name": "가입 직후 청구",
+      "what": "가입 후 3개월 내 사고 발생 증권 수",
+      "unit": "개",
+      "caution": 2,
+      "danger": 3
+    },
+    {
+      "key": "exempt",
+      "name": "면책 이력",
+      "what": "면책 처리 청구 건수",
+      "unit": "건",
+      "caution": 2,
+      "danger": 3
+    },
+    {
+      "key": "denied",
+      "name": "부지급 이력",
+      "what": "부지급 처리 청구 건수",
+      "unit": "건",
+      "caution": 3,
+      "danger": 5
+    },
+    {
+      "key": "late",
+      "name": "접수 지연",
+      "what": "접수 소요 3개월 이상 사고 건수",
+      "unit": "건",
+      "caution": 1,
+      "danger": 2
+    },
+    {
+      "key": "unrepaired",
+      "name": "미수선수리비 반복",
+      "what": "미수선수리비 지급 사고 건수",
+      "unit": "건",
+      "caution": 2,
+      "danger": 3
+    },
+    {
+      "key": "dlq",
+      "name": "카드 연체 중 청구",
+      "what": "연체 등록 중 지급 사고 건수",
+      "unit": "건",
+      "caution": 1,
+      "danger": 2
+    }
+  ]
+}
